@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Bancaire - Support Client</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏦 Support Client Bancaire</h1>
+            <p>Assistant virtuel disponible 24h/24 pour répondre à vos questions</p>
+        </header>
+
+        <div class="welcome-section">
+            <div class="features">
+                <div class="feature-card">
+                    <h3>💰 Solde et Comptes</h3>
+                    <p>Consultez votre solde et informations de compte</p>
+                </div>
+                <div class="feature-card">
+                    <h3>💳 Cartes Bancaires</h3>
+                    <p>Gestion de vos cartes et problèmes associés</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📊 Transactions</h3>
+                    <p>Suivi et questions sur vos opérations</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🚨 Sécurité</h3>
+                    <p>Alertes fraude et sécurité de votre compte</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h2>Comment puis-je vous aider aujourd'hui ?</h2>
+                <a href="/chat" class="chat-button">Démarrer la Conversation</a>
+                
+                <div class="quick-questions">
+                    <h4>Questions fréquentes :</h4>
+                    <ul>
+                        <li>"Quel est mon solde actuel ?"</li>
+                        <li>"Je veux bloquer ma carte"</li>
+                        <li>"Problème avec une transaction"</li>
+                        <li>"Signaler une fraude"</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>💡 Conseil : En cas d'urgence, contactez immédiatement le 0 800 123 456</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,34 @@
+# Environnements virtuels Python
+venv/
+env/
+ENV/
+
+# Fichiers de base de données
+*.db
+*.sqlite3
+
+# Fichiers d'environnement (variables sensibles)
+.env
+.env.local
+.env.production
+
+# Fichiers de cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers de système
+.DS_Store
+Thumbs.db
+
+# Fichiers de log
+*.log
+
+# Fichiers de configuration IDE
+.vscode/
+.idea/
+
+# Fichiers de sauvegarde
+*.bak
+*.backup

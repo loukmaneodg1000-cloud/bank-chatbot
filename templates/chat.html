@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Support Bancaire</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>💬 Chat Support Client</h2>
+            <div class="chat-info">
+                <span class="status online">● En ligne</span>
+                <button id="back-btn" class="btn-secondary">Retour</button>
+            </div>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <strong>Assistant:</strong> Bonjour ! Je suis votre assistant bancaire virtuel. Comment puis-je vous aider aujourd'hui ?
+                </div>
+                <div class="message-time" id="currentTime"></div>
+            </div>
+        </div>
+
+        <div class="quick-actions" id="quickActions">
+            <button class="quick-btn" data-message="Quel est mon solde ?">Solde</button>
+            <button class="quick-btn" data-message="Problème avec ma carte">Carte Bancaire</button>
+            <button class="quick-btn" data-message="Dernières transactions">Transactions</button>
+            <button class="quick-btn" data-message="Signaler une fraude">Alerte Fraude</button>
+        </div>
+
+        <div class="chat-input-container">
+            <div class="input-group">
+                <input type="text" id="messageInput" placeholder="Tapez votre message ici..." maxlength="500">
+                <button id="sendBtn">Envoyer</button>
+            </div>
+            <div class="escalation-section" id="escalationSection" style="display: none;">
+                <p>Je peux vous mettre en relation avec un conseiller humain si nécessaire.</p>
+                <button id="escalateBtn" class="btn-escalate">Parler à un conseiller</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
